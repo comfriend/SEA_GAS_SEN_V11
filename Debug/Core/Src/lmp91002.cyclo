@@ -1,0 +1,6 @@
+../Core/Inc/common.h:355:22:delay_loop	2
+../Core/Src/lmp91002.c:29:6:LMP91002_Manager	5
+../Core/Src/lmp91002.c:43:6:LMP91002_HS_Proc	8
+../Core/Src/lmp91002.c:194:6:LMP91002_CO_Proc	8
+../Core/Src/lmp91002.c:345:6:LMP91002_O2_Proc	1
+../Core/Src/lmp91002.c:500:6:LMP91002_MT_Proc	1

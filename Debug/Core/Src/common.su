@@ -1,0 +1,16 @@
+../Core/Inc/common.h:355:22:delay_loop	16	static
+../Core/Src/common.c:17:6:INIT_Manager	8	static
+../Core/Src/common.c:30:6:INIT_EEP_Proc	8	static
+../Core/Src/common.c:71:6:EEP_Manager	24	static
+../Core/Src/common.c:131:5:EEP_Write	40	static
+../Core/Src/common.c:153:5:EEP_Read	40	static
+../Core/Src/common.c:181:6:OPR_Manager	4	static
+../Core/Src/common.c:192:6:TIMER_1msManager	8	static
+../Core/Src/common.c:214:6:TIMER_10msManager	4	static
+../Core/Src/common.c:249:6:TIMER_1000msManager	4	static
+../Core/Src/common.c:275:6:WAR_Manager	4	static
+../Core/Src/common.c:327:6:LED_Manager	8	static
+../Core/Src/common.c:349:6:LED1_Proc	4	static
+../Core/Src/common.c:384:6:LED2_Proc	4	static
+../Core/Src/common.c:412:6:HAL_UART_RxCpltCallback	24	static
+../Core/Src/common.c:445:6:HAL_TIM_PeriodElapsedCallback	16	static

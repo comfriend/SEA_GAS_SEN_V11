@@ -1,0 +1,9 @@
+../Core/Src/com485.c:60:5:ModbusCRC16	2
+../Core/Src/com485.c:83:6:COM485_Tx	1
+../Core/Src/com485.c:87:6:COM485_String	1
+../Core/Src/com485.c:92:6:COM485_BufTx	1
+../Core/Src/com485.c:98:6:COM485_Manager	8
+../Core/Src/com485.c:127:6:COM485_RxParsing_Proc	124
+../Core/Src/com485.c:492:6:COM485_TXUP_Manager	1
+../Core/Src/com485.c:505:6:COM485_RxReadyInit	1
+../Core/Src/com485.c:511:6:COM485_Transmit	1

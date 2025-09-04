@@ -1,0 +1,2 @@
+../Core/Src/ads1115.c:17:6:ADS1115_Manager	48	static
+../Core/Src/ads1115.c:113:6:SEN_Manager	32	static
